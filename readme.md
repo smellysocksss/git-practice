@@ -4,4 +4,4 @@
 «Основы работы с Git и GitHub».
 
 ## Автор
-misha maers
+dinis
